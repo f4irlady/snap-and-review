@@ -120,7 +120,35 @@ app/src/main/java/com/zhengxu/snapreview/
 | 加密保存 Key | EncryptedSharedPreferences + Keystore 兜底 | L06 推荐，但该库 2025-04 已废弃 |
 | printed Latin | 捆绑版 Latin 模型 | 捆绑版不依赖 GMS，国产手机可用 |
 
-## 8. 测试
+## 8. Release 签名
+
+| 文件 | 作用 | 是否进仓库 |
+|---|---|---|
+| `keystore/snapreview-release.jks` | 发布密钥（RSA 2048，有效期 10000 天） | ❌ 已 gitignore |
+| `keystore.properties` | 密钥路径与口令 | ❌ 已 gitignore |
+| `app/build/outputs/apk/release/app-release.apk` | 已签名产物 | ❌ 已 gitignore |
+
+`app/build.gradle` 在 `keystore.properties` 存在时自动启用 `signingConfigs.release`；文件缺失时只是产出未签名包，不会让构建失败。
+
+```bash
+./gradlew assembleRelease
+# 校验签名
+$ANDROID_HOME/build-tools/<ver>/apksigner verify --print-certs app/build/outputs/apk/release/app-release.apk
+```
+
+当前证书指纹（SHA-256）：
+`9e4c723af38f746ab4998b6d0f3eb8ee8f4c3b05e8f8b50be571bbfc5caa26bb`
+
+**换密码**（改成你自己的）：
+```bash
+keytool -storepasswd -keystore keystore/snapreview-release.jks
+keytool -keypasswd  -keystore keystore/snapreview-release.jks -alias snapreview
+# 然后把新口令写回 keystore.properties
+```
+
+**务必备份** `keystore/snapreview-release.jks` 与 `keystore.properties`：密钥一旦丢失，同一个 App 的后续版本就再也无法升级，只能换包名重新发布。
+
+## 9. 测试
 
 ```bash
 ./gradlew testDebugUnitTest
