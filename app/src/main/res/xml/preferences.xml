@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory android:title="@string/settings_llm">
+
+        <Preference
+            android:key="api_key"
+            android:title="@string/settings_api_key"
+            android:summary="@string/settings_api_key_summary" />
+
+        <EditTextPreference
+            android:key="base_url"
+            android:title="@string/settings_base_url"
+            android:defaultValue="https://api.deepseek.com/v1/"
+            android:dialogTitle="@string/settings_base_url" />
+
+        <EditTextPreference
+            android:key="model"
+            android:title="@string/settings_model"
+            android:defaultValue="deepseek-chat"
+            android:dialogTitle="@string/settings_model" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/settings_notifications">
+
+        <SwitchPreferenceCompat
+            android:key="notifications_enabled"
+            android:title="@string/settings_notifications"
+            android:summary="@string/settings_notifications_desc"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/settings_about">
+
+        <Preference
+            android:key="about"
+            android:title="@string/settings_about"
+            android:summary="@string/settings_about_desc"
+            android:selectable="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

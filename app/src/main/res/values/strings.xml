@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Snap &amp; Review</string>
+
+    <string name="tab_capture">收录</string>
+    <string name="tab_today">今日</string>
+    <string name="tab_stats">统计</string>
+    <string name="tab_agent">助手</string>
+
+    <string name="capture_title">一张照片，一条错题</string>
+    <string name="pick_image">从相册选择</string>
+    <string name="take_photo">拍照</string>
+    <string name="image_placeholder">还没有图片</string>
+    <string name="question_hint">题目文字（可编辑）</string>
+    <string name="course_hint">课程</string>
+    <string name="error_type_label">这次为什么错？</string>
+    <string name="note_hint">备注（可选）</string>
+    <string name="save">保存 · 1 天后复习</string>
+    <string name="saved">已保存，明天开始复习</string>
+    <string name="ocr_running">正在本地识别文字…</string>
+    <string name="ocr_failed">没认出文字，请手动输入（原图已保留）</string>
+    <string name="need_text">题目文字不能为空</string>
+
+    <string name="today_title">今日待复习</string>
+    <string name="today_empty">今天没有到期的错题，休息一下。</string>
+    <string name="reviewed">已复习</string>
+    <string name="later">稍后</string>
+    <string name="export_sheet">导出 A4</string>
+    <string name="export_done">已生成 PDF，可在分享面板中发送</string>
+    <string name="export_share_title">分享复习纸</string>
+    <string name="archived">已归档</string>
+    <string name="due_today">今天</string>
+    <string name="due_overdue">已逾期</string>
+
+    <string name="stats_title">错因统计</string>
+    <string name="stats_total">错题总数</string>
+    <string name="stats_due">今日到期</string>
+    <string name="stats_reviewed">本周复习</string>
+    <string name="stats_by_type">按错因</string>
+    <string name="stats_by_course">按课程</string>
+    <string name="stats_empty">还没有数据</string>
+
+    <string name="agent_title">错题助手</string>
+    <string name="agent_hint">例如：把刚才那道题记成概念不清，三天后提醒我</string>
+    <string name="agent_send">发送</string>
+    <string name="agent_placeholder">说点什么…</string>
+    <string name="agent_no_key">还没有配置 API Key，助手不可用；其余功能不受影响。</string>
+    <string name="agent_go_settings">去设置</string>
+    <string name="confirm_write">这一步会修改你的错题本，确认执行吗？</string>
+    <string name="confirm">确认</string>
+    <string name="cancel">取消</string>
+    <string name="rejected">已取消该操作</string>
+    <string name="trace_label">执行记录</string>
+
+    <string name="settings_title">设置</string>
+    <string name="settings_llm">语言模型</string>
+    <string name="settings_api_key">API Key</string>
+    <string name="settings_api_key_summary">未设置</string>
+    <string name="settings_api_key_set">已设置（••••%1$s）</string>
+    <string name="settings_base_url">接口地址</string>
+    <string name="settings_model">模型</string>
+    <string name="settings_notifications">复习提醒</string>
+    <string name="settings_notifications_desc">到期时发送通知（系统可能延迟）</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_about_desc">核心功能完全离线，不依赖任何模型。</string>
+    <string name="settings_saved">已保存</string>
+
+    <string name="channel_review">复习提醒</string>
+    <string name="channel_review_desc">错题到期时提醒你复习</string>
+    <string name="notif_title">%1$s · %2$s</string>
+    <string name="notif_permission_denied">未授予通知权限，到期提醒不会出现；「今日」页仍然准确。</string>
+
+    <string name="detail_title">错题详情</string>
+    <string name="delete">删除</string>
+    <string name="delete_confirm">删除这条错题？</string>
+    <string name="saved_changes">已保存修改</string>
+    <string name="stage_label">第 %1$d / 3 轮</string>
+</resources>

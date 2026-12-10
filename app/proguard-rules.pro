@@ -1,0 +1,4 @@
+-keep class com.zhengxu.snapreview.agent.dto.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn okhttp3.**

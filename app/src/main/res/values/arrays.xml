@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="courses">
+        <item>EE5415</item>
+        <item>EE6605</item>
+        <item>EE3210</item>
+        <item>EE4146</item>
+        <item>其他</item>
+    </string-array>
+</resources>

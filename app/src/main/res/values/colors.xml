@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2F5D62</color>
+    <color name="primary_dark">#1F3E42</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="secondary">#C46A3B</color>
+    <color name="careless">#C0392B</color>
+    <color name="concept_gap">#2C6FB8</color>
+    <color name="unseen_method">#7D5BA6</color>
+    <color name="surface_muted">#EEF1F4</color>
+</resources>
