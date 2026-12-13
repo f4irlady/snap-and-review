@@ -1,0 +1,4 @@
+# Keep REPOSITORY line endings consistent across Windows/macOS/Linux
+* text=auto
+*.bat text eol=crlf
+gradlew text eol=lf
