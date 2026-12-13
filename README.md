@@ -5,12 +5,16 @@ EE5415 Mobile Applications Design and Development · Individual Project · 72660
 
 > 设计底线：**Agent 是加速器，不是依赖**。核心链路（收录 / 复习 / 统计 / 导出）完全离线，不需要任何模型。
 
+仓库：<https://github.com/f4irlady/snap-and-review> · 安装包见 Releases / `apk/`
+
 ---
 
 ## 1. 构建与运行
 
 ### 方式 A：Android Studio（推荐）
 用 Android Studio 打开本目录，等待 Gradle Sync 完成，直接 Run。
+
+> 路径提示：请把工程放在**纯英文路径**下（例如 `D:\SnapAndReview`）。Gradle 的 test worker 在含中文的路径下会报 `ClassNotFoundException`（Windows 路径编码的已知问题），编译与打包不受影响。
 
 ### 方式 B：命令行
 ```bash
